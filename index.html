@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keerthana A | Data Science &amp; Analytics Professional</title>
+  <meta
+    name="description"
+    content="Portfolio of Keerthana A — Data Science & Analytics Professional skilled in Python, SQL, Power BI, DAX, ETL, Machine Learning, and Deep Learning."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Glow -->
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Keerthana A Home">
+        <span class="brand-mark">KA</span>
+        <span class="brand-text">Keerthana<span class="accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark or light theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Hire Me</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to Data Science &amp; Analytics Opportunities</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I&apos;m</p>
+          <h1 class="hero-title">KEERTHANA A</h1>
+          <div class="hero-role-wrap">
+            <span class="hero-role-prefix">Data Science &amp; Analytics Professional</span>
+            <span class="hero-typed" id="typedRole" aria-live="polite"></span>
+          </div>
+
+          <p class="hero-summary">
+            Currently pursuing M.Sc. Computer Science at Holy Cross College of Management and Technology,
+            with a B.Sc. in Computer Science (Data Science &amp; Analytics) from Karunya University. Passionate
+            about transforming data into actionable insights using Python, SQL, Power BI, Generative AI, and IoT.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <div class="hero-socials">
+            <a
+              href="https://linkedin.com/in/keerthana-keerthana/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/keerthana-dataanalytics"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+              </svg>
+              GitHub
+            </a>
+            <a href="mailto:keerthanadeepa311@gmail.com" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              Email
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-ring-outer" aria-hidden="true"></div>
+            <div class="profile-ring-inner" aria-hidden="true">
+              <img
+                src="assets/keerthana.jpg"
+                alt="Keerthana A — Data Science & Analytics Professional"
+                class="profile-img"
+              />
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-value">8+ Projects</span>
+              <span class="badge-sep" aria-hidden="true"></span>
+              <span class="badge-label">BI · AI · IoT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Career Objective &amp; Profile</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <div class="card-icon-row">
+              <span class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </span>
+              <h3>Career Objective</h3>
+            </div>
+            <p class="about-text">
+              Aspiring data professional currently pursuing an M.Sc. in Computer Science, with a B.Sc. in
+              Computer Science specializing in Data Science and Analytics from Karunya University.
+              Proficient in Python, SQL (MySQL and SQL Server), Power BI, and Tableau. Skilled in data
+              analysis, data visualization, ETL, Generative AI, and IoT development. Passionate about
+              transforming data into meaningful insights and developing intelligent solutions to support
+              data-driven decision-making and business growth.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-num">M.Sc.</span>
+                <span class="highlight-desc">Currently Pursuing</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-num">8+</span>
+                <span class="highlight-desc">Completed Projects</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-num">6 Certs</span>
+                <span class="highlight-desc">BI · AWS · GenAI · FSD</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card info-card reveal">
+            <h3>Personal &amp; Contact Details</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Location</span>
+                <span class="info-value">Theni, Tamil Nadu</span>
+              </li>
+              <li>
+                <span class="info-label">Phone</span>
+                <a href="tel:+918925254367" class="info-value info-link">+91 89252 54367</a>
+              </li>
+              <li>
+                <span class="info-label">Email</span>
+                <div class="info-copy-wrap">
+                  <a href="mailto:keerthanadeepa311@gmail.com" class="info-value info-link">
+                    keerthanadeepa311@gmail.com
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="keerthanadeepa311@gmail.com"
+                    title="Copy email"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </li>
+              <li>
+                <span class="info-label">LinkedIn</span>
+                <a
+                  href="https://linkedin.com/in/keerthana-keerthana/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="info-value info-link"
+                >
+                  linkedin.com/in/keerthana-keerthana
+                </a>
+              </li>
+              <li>
+                <span class="info-label">GitHub</span>
+                <a
+                  href="https://github.com/keerthana-dataanalytics"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="info-value info-link"
+                >
+                  github.com/keerthana-dataanalytics
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Education</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>M.Sc. Computer Science (Currently Pursuing)</h3>
+                  <p class="timeline-org">
+                    Holy Cross College of Management and Technology (Affiliated to Mahatma Gandhi University)
+                    &middot; Idukki, Kerala
+                  </p>
+                </div>
+                <span class="timeline-date">September 2025 – July 2027</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="metric-pill">Current Grade: A</span>
+                <span class="metric-pill metric-pill-status">Status: Pursuing</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>B.Sc. Computer Science (Data Science and Analytics)</h3>
+                  <p class="timeline-org">Karunya University &middot; Coimbatore, Tamil Nadu</p>
+                </div>
+                <span class="timeline-date">August 2022 – April 2025</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="metric-pill">CGPA: 8.1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>HSC in Computer Math</h3>
+                  <p class="timeline-org">Gayathiri Matric School &middot; Theni, Tamil Nadu</p>
+                </div>
+                <span class="timeline-date">March 2022</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="metric-pill">Percentage: 78.5%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>SSLC</h3>
+                  <p class="timeline-org">Gayathiri Matric School &middot; Theni, Tamil Nadu</p>
+                </div>
+                <span class="timeline-date">March 2020</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="metric-pill">Percentage: 98%</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Skills</span>
+          <h2 class="section-title">Technical &amp; Soft Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skills-card reveal">
+            <div class="skills-card-header">
+              <span class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <div>
+                <h3>Technical Skills</h3>
+                <p>Analytics, BI, Programming &amp; AI</p>
+              </div>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Data Analysis</span>
+              <span class="skill-chip">Data Visualization</span>
+              <span class="skill-chip">Generative AI</span>
+              <span class="skill-chip">Power BI</span>
+              <span class="skill-chip">DAX (Data Analysis Expressions)</span>
+              <span class="skill-chip">ETL (Extract, Transform, Load)</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">Microsoft Tools</span>
+              <span class="skill-chip">MySQL</span>
+              <span class="skill-chip">CSS</span>
+            </div>
+          </div>
+
+          <div class="card skills-card reveal">
+            <div class="skills-card-header">
+              <span class="icon-box icon-box-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Soft Skills</h3>
+                <p>Collaboration, Communication &amp; Execution</p>
+              </div>
+            </div>
+            <div class="skill-chips skill-chips-soft">
+              <span class="skill-chip">Communication</span>
+              <span class="skill-chip">Leadership</span>
+              <span class="skill-chip">Teamwork</span>
+              <span class="skill-chip">Time Management</span>
+              <span class="skill-chip">Problem Solving</span>
+              <span class="skill-chip">Critical Thinking</span>
+              <span class="skill-chip">Adaptability</span>
+              <span class="skill-chip">Attention to Detail</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Hands-on projects across Business Intelligence, Deep Learning, Computer Vision, and Frontend Development.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All (8)</button>
+          <button class="filter-btn" data-filter="bi" type="button">Data Analytics &amp; BI</button>
+          <button class="filter-btn" data-filter="ai" type="button">AI, Deep Learning &amp; IoT</button>
+          <button class="filter-btn" data-filter="web" type="button">Web Development</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">AI &amp; IoT</span>
+              <span class="project-badge">Featured</span>
+            </div>
+            <h3>Aether-8266 – Embodied Groq AI IoT Agent</h3>
+            <p>
+              Developed an AI-powered IoT system using ESP8266 and ESP32 integrated with Groq AI,
+              enabling hardware control through voice and text commands, real-time device monitoring,
+              and offline automation.
+            </p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>MicroPython</span>
+              <span>ESP8266</span>
+              <span>ESP32</span>
+              <span>Groq AI</span>
+              <span>IoT</span>
+              <span>Generative AI</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Computer Vision</span>
+              <a
+                href="https://github.com/keerthana-dataanalytics/eyes-mouse-using-python"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="copy-btn cert-link"
+              >
+                GitHub &nearr;
+              </a>
+            </div>
+            <h3>
+              <a
+                href="https://github.com/keerthana-dataanalytics/eyes-mouse-using-python"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-title-link"
+              >
+                Eyes-Controlled Mouse using Python
+              </a>
+            </h3>
+            <p>
+              Developed a Python-based virtual mouse that uses eye tracking to control cursor movement
+              for hands-free computer interaction.
+            </p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Computer Vision</span>
+              <span>Eye Tracking</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">AI &amp; Speech</span>
+            </div>
+            <h3>Virtual Assistant with Voice Recognition</h3>
+            <p>
+              Developed a Python-based assistant using speech-to-text technology to perform various tasks
+              through voice commands.
+            </p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>AI</span>
+              <span>Speech Recognition</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Computer Vision</span>
+            </div>
+            <h3>Age &amp; Gender Detection</h3>
+            <p>
+              Built a deep learning model for facial analysis that can accurately predict age and gender
+              from images.
+            </p>
+            <div class="tech-tags">
+              <span>Deep Learning</span>
+              <span>Computer Vision</span>
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-cat">Healthcare AI</span>
+              <span class="project-badge">86.6% Accuracy</span>
+            </div>
+            <h3>Gastrointestinal Disease Detection using Deep Learning</h3>
+            <p>
+              Built and compared deep learning models on the Kvasir dataset, achieving 86.6% accuracy
+              with CNN for real-time GI disease classification.
+            </p>
+            <div class="tech-tags">
+              <span>Deep Learning</span>
+              <span>Computer Vision</span>
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-cat">Frontend Web</span>
+            </div>
+            <h3>Frontend Development for CRM Spices Website</h3>
+            <p>
+              Developed the frontend of CRM Spices using HTML, CSS, and basic web tools. Enhanced
+              practical skills in responsive design and UI development.
+            </p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive Web Design</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="bi">
+            <div class="project-top">
+              <span class="project-cat">Power BI</span>
+            </div>
+            <h3>Amazon Sales Analysis</h3>
+            <p>
+              Delivered insights from Amazon sales data using Power BI dashboards to identify trends
+              and opportunities.
+            </p>
+            <div class="tech-tags">
+              <span>Power BI</span>
+              <span>Data Analysis</span>
+              <span>Visualization</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="bi">
+            <div class="project-top">
+              <span class="project-cat">Healthcare BI</span>
+            </div>
+            <h3>Depression Data Analysis</h3>
+            <p>
+              Created comprehensive reports using Power BI to uncover mental health trends and patterns.
+            </p>
+            <div class="tech-tags">
+              <span>Power BI</span>
+              <span>Healthcare</span>
+              <span>Data Analysis</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Certificates</span>
+          <h2 class="section-title">Licenses &amp; Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="card cert-card reveal">
+            <div class="cert-header">
+              <span class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </span>
+              <span class="cert-grade">Grade: A</span>
+            </div>
+            <h3>Power BI – SLA &amp; IBM</h3>
+            <p class="cert-meta">Credential Verification</p>
+            <div class="cert-id-row">
+              <span>ID: <code>SLAPB03062024</code></span>
+              <button type="button" class="copy-btn" data-copy="SLAPB03062024">Copy ID</button>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-header">
+              <span class="icon-box icon-box-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <span class="cert-grade">March 2024</span>
+            </div>
+            <h3>Google Data Analytics Professional Certificate</h3>
+            <p class="cert-meta">Platform: Coursera</p>
+            <div class="cert-id-row">
+              <span>Completed: <strong>March 2024</strong></span>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-header">
+              <span class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="cert-grade">Jun 19 – Jul 23, 2025</span>
+            </div>
+            <h3>Full Stack Development – NoviTech</h3>
+            <p class="cert-meta">
+              Successfully completed a 30-day Masterclass in Full Stack Development conducted by NoviTech R&amp;D Private Limited.
+            </p>
+            <div class="cert-id-row">
+              <span>ID: <code>NT_B41FSD153</code></span>
+              <button type="button" class="copy-btn" data-copy="NT_B41FSD153">Copy ID</button>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-header">
+              <span class="icon-box icon-box-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                </svg>
+              </span>
+              <span class="cert-grade">May 2026</span>
+            </div>
+            <h3>AWS Certified Developer – Associate Course</h3>
+            <p class="cert-meta">
+              Successfully completed the AWS Certified Developer – Associate Certification course through Infosys Springboard.
+            </p>
+            <div class="cert-id-row">
+              <span>Completed: <strong>May 5, 2026</strong></span>
+              <span class="cert-subdate">Issued: May 6, 2026</span>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-header">
+              <span class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </span>
+              <span class="cert-grade">May 4 – Jun 9, 2026</span>
+            </div>
+            <h3>Data Analytics – NoviTech</h3>
+            <p class="cert-meta">
+              Successfully completed a 30-day Masterclass in Data Analytics conducted by NoviTech R&amp;D Private Limited.
+            </p>
+            <div class="cert-id-row">
+              <span>ID: <code>NT_B48DAET508</code></span>
+              <button type="button" class="copy-btn" data-copy="NT_B48DAET508">Copy ID</button>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-header">
+              <span class="icon-box icon-box-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"></path>
+                </svg>
+              </span>
+              <span class="cert-grade">Aug 29, 2026 &middot; 2 hrs</span>
+            </div>
+            <h3>Ethics &amp; Generative AI (GenAI)</h3>
+            <p class="cert-meta">
+              Successfully completed a course on ethics and responsible practices in Generative Artificial Intelligence. Platform: Udemy &middot; Instructor: Steve Ballinger, MBA.
+            </p>
+            <div class="cert-id-row">
+              <span>Udemy Certificate</span>
+              <a
+                href="https://ude.my/UC-e7c3a7b9-508d-45cd-a472-482531dcf968"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="copy-btn cert-link"
+              >
+                View Certificate &nearr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 / Contact</span>
+          <h2 class="section-title">Let&apos;s Connect</h2>
+          <p class="section-subtitle">
+            Interested in hiring or collaborating on data analytics, BI dashboards, or AI projects? Reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <a href="mailto:keerthanadeepa311@gmail.com" class="card contact-item">
+              <span class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <div>
+                <h4>Email</h4>
+                <p>keerthanadeepa311@gmail.com</p>
+              </div>
+            </a>
+
+            <a href="tel:+918925254367" class="card contact-item">
+              <span class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 89252 54367</p>
+              </div>
+            </a>
+
+            <div class="card contact-item">
+              <span class="icon-box icon-box-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <h4>Location</h4>
+                <p>Theni, Tamil Nadu</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="Enter your name" required />
+            </div>
+            <div class="form-row">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Write your message for Keerthana..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send via Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Keerthana A. Data Science &amp; Analytics Portfolio.</p>
+      <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
